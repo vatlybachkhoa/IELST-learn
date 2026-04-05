@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Learner",
+  "description": "Ứng dụng luyện thi IELTS Band 5-6 dành cho sinh viên Việt Nam với sự hỗ trợ của AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
